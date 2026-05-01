@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "name": "Juventud Bialik",
+    "place": "Devoto, Buenos Aires",
+    "instagram": "https://www.instagram.com/juventudbialik/",
+    "email": "info@bialik-devoto.edu.ar"
+  },
+  "hero": {
+    "kicker": "Bialik · Devoto · Desde 2018",
+    "title": "Somos Juventud Bialik",
+    "subtitle": "Identidad, comunidad y pertenencia",
+    "description": "Un espacio donde se forjan amistades, se vive la identidad judía y cada joven encuentra su lugar. Madrijim, janijim y familias, todo Bialik.",
+    "primaryCta": "Ver actividades",
+    "secondaryCta": "Sumate"
+  },
+  "stats": [
+    { "value": "+300", "label": "Jóvenes" },
+    { "value": "+6", "label": "Años activos" },
+    { "value": "3", "label": "Grupos" },
+    { "value": "1", "label": "Comunidad" }
+  ],
+  "groups": [
+    { "name": "Neder", "age": "Primaria", "time": "Sábados · 14:30 a 18:00", "description": "Primeros pasos en la vida comunitaria con juegos, peulot y amistades." },
+    { "name": "Jalutzim", "age": "Secundaria", "time": "Sábados · 14:30 a 18:00", "description": "Actividades para crecer, debatir, crear y fortalecer el grupo." },
+    { "name": "Centro", "age": "Secundaria alta", "time": "Sábados · 17:00 a 20:00", "description": "Encuentros con más autonomía, liderazgo y proyectos propios." }
+  ],
+  "news": [
+    {
+      "title": "Bialik de noche para Jalutzim",
+      "date": "09 Mayo",
+      "tag": "Nuevo",
+      "summary": "Una noche especial con juegos, cena, peulá y cierre comunitario en la escuela.",
+      "link": "https://www.instagram.com/juventudbialik/"
+    },
+    {
+      "title": "Presentación Hanala 2026",
+      "date": "17 Mayo",
+      "tag": "Abierto",
+      "summary": "Sábado de peulot con presentación de la nueva Hanala y actividades para todos los grupos.",
+      "link": "https://www.instagram.com/juventudbialik/"
+    },
+    {
+      "title": "Merienda comunitaria",
+      "date": "24 Mayo",
+      "tag": "Próximamente",
+      "summary": "Una tarde para compartir entre grupos, familias y madrijim.",
+      "link": "https://www.instagram.com/juventudbialik/"
+    }
+  ],
+  "carousel": [
+    {
+      "title": "Campamentos",
+      "caption": "Fin de semana de convivencia, juegos y recuerdos que quedan para siempre.",
+      "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "title": "Peulot",
+      "caption": "Sábados de encuentro, creatividad, juegos y conversación.",
+      "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "title": "Comunidad",
+      "caption": "Una juventud que se arma con amistad, identidad y presencia.",
+      "image": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1400&q=80"
+    }
+  ],
+  "activities": [
+    { "title": "Campamentos", "tag": "Anual", "icon": "Tent", "description": "El evento más esperado del año: convivencia, actividades al aire libre y momentos únicos." },
+    { "title": "Shabat y festividades", "tag": "Mensual", "icon": "Flame", "description": "Cenas de Shabat, Janucá, Purim, Pesaj y fechas especiales vividas en comunidad." },
+    { "title": "Peulot y deportes", "tag": "Semanal", "icon": "Goal", "description": "Juegos, deportes y dinámicas grupales para fortalecer vínculos." },
+    { "title": "Curso de madrijim", "tag": "Semanal", "icon": "BookOpen", "description": "Formación en liderazgo, educación judía y acompañamiento de grupos." },
+    { "title": "Arte y cultura", "tag": "Mensual", "icon": "Music", "description": "Teatro, música, expresión artística y cultura judaica." },
+    { "title": "Israel", "tag": "Anual", "icon": "MapPinned", "description": "Hebreo, historia y cultura israelí como parte central de nuestra identidad." }
+  ]
+}
